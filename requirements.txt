@@ -1,0 +1,6 @@
+streamlit
+chromadb
+openai
+tiktoken
+PyPDF2
+python-dotenv
